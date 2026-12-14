@@ -1,3 +1,43 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+.card{
+  width: 300px;
+  height: 400px;
+  margin : 4% 10% ;
+  padding : 10% ;
+  border : 10px solid rgb(230, 232, 237);
+}
+.card img{
+  width: 100%;
+  height: 50%;
+  border-radius: 10px;
+}
+.cardData h4 {
+  margin-top: 18px;
+  margin-bottom: 5px;
+  font-family: sans-serif;
+  font-weight: 600;
+}
+.cardData .checked {
+  margin-top: 1px;
+}
 .checked {
   color: orange;
+}
+.info {
+  margin-top: 10px;
+  font-family: sans-serif;
+}
+.info li{
+  display: inline-block;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+.info p{
+  margin-top: 10px;
+  font-family: sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
 }
