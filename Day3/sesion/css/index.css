@@ -44,7 +44,7 @@ div p span{
   letter-spacing: 1.4px;
   word-spacing: 10px; */
  /* }  */
- section{
+ /* section{
   background-color : rgb(230, 232, 237);
   line-height:25px;
   letter-spacing: 1.4px;
@@ -57,5 +57,10 @@ div p span{
  }
  div img {
   height: 100%;
- }
- 
+ } */
+div{
+  width:50% ;
+  min-height :5rem;
+  max-height :10rem;
+  background-color: rgb(230, 232, 237);
+}
