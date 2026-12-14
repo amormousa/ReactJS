@@ -46,3 +46,16 @@
   margin-bottom: 10px;
   border: 1px solid rgb(230, 232, 237);
 }
+.cardBtn{
+  background-color: rgb(230, 232, 237);
+}
+.dateBtn{
+  background-color: rgb(72, 93, 145);
+}
+
+.dateBtn .btn{
+background-color: rgb(24, 25, 28);
+}
+.sbtBtn{
+  background-color: rgb(11, 43, 127);
+}
