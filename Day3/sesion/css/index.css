@@ -1,0 +1,33 @@
+*{
+  /* background-color: lightgray; */
+}
+/* #oneTst{
+  color:rgb(255, 100, 150);
+  background-color: rgb(100, 150, 255);
+}
+.two{
+  color: blue;
+  border : 2px  black;
+  border-style: solid;
+}
+li{
+  color: green;
+}
+div p span{
+  color: yellow;
+} */
+/* #bgimg{
+  background-image: url(../img/bg.png) ;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: top;
+  background-attachment: scroll;
+} */
+.first{
+  font-size: 1.5rem;
+  font-weight: 300;
+  font-style : italic ;
+  text-decoration: underline;
+  text-decoration-style:dotted ;
+  text-decoration-thickness: 3px;
+}
