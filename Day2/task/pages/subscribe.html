@@ -3,60 +3,44 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>مكتبة الحي - اشتراك معنا</title>
+  <title>Document</title>
 </head>
 <body>
-  <header>
-    <img src="../img/image.png" alt="logo" id="topLogo">
-    <h1>مكتبة الحي</h1>
-    <h3>اقرأ، استعير، واتعلّم معانا</h3>
-    <nav>
-      <ul>
-        <li><a href="../task.html#main">الرئيسية</a></li>
-        <li><a href="../task.html#books">الكتب</a></li>
-        <li><a href="../task.html#event">الفاعليات</a></li>
-        <li><a href="subscribe.html">اشتراك معنا</a></li>
-      </ul>
-      <h3>عن المكتبة</h3>
-    </nav>
-  </header>
-  <main>
-    <section>
-      <h2>استمارة الاشتراك</h2>
-      <h3>بياناتك</h3>
-      <form action="" enctype="multipart/form-data">
-        <label for="name">الاسم بالكامل</label>
-        <input type="text" name="name" id="name" required placeholder="مثال: احمد محمد"> <br>
-        <label for="email">الايميل</label>
-        <input type="email" name="email" id="email" placeholder="name@example.com"> <br>
-        <label for="phone">رقم الموبيل</label>
-        <input type="tel" name="phone" id="phone" placeholder="01xxxxxxxxx"> <br>
-        <label for="BD">تاريخ الميلاد</label>
-        <input type="date" name="BD" id="BD"> <br>
-        <label>نوع الاشتراك</label> <br>
-        <input type="radio" value="شهري" name="typeSubscription" id="monthly"> شهري
-        <input type="radio" value="سنوي" name="typeSubscription" id="yearly"> سنوي <br>
-        <label>اهتماماتك</label> <br>
-        <input type="checkbox" name="interested" value="روايات" id="novels"> روايات
-        <input type="checkbox" name="interested" value="علوم" id="science"> علوم
-        <input type="checkbox" name="interested" value="تاريخ" id="history"> تاريخ
-        <input type="checkbox" name="interested" value="كتب الأطفال" id="children"> كتب الأطفال <br>
-        <label for="branch">الفرع</label> <br>
-        <select name="branch" id="branch">
-          <option value="" selected>اختار الفرع</option>
-          <option value="الحي الاول">الحي الاول</option>
-          <option value="الحي التاني">الحي التاني</option>
-          <option value="الحي التالت">الحي التالت</option>
-        </select>
-        <br>
-        <label for="notes">ملاحظات</label>
-        <textarea id="notes" placeholder="write your idea and take u time"></textarea>
-        <br>
-        <input type="submit" value="اشترك دلوقتي">
-        <input type="reset" value="امسح البيانات">
-      </form>
-    </section>
-  </main>
-  <footer><p>© 2026 مكتبة الحي. كل الحقوق محفوظة.</p></footer>
+  <section>
+    <h2>استمارة الاشتراك</h2>
+    <h3>بياناتك</h3>
+    <form action="" enctype="multipart/form-data">
+      <label for="name">الاسم بالكامل</label>
+      <input type="text" name="name" id="name" required placeholder="مثال: احمد محمد"> <br>
+      <label for="email">الايميل </label>
+      <input type="email" name="email" id="email"  placeholder="name@example.com"> <br>
+      <label for="phone">رقم الموبيل</label>
+      <input type="tel" name="phone" id="phone"  placeholder=" 01xxxxxxxxx"> <br>
+      <label for="BD">تاريخ الميلاد</label>
+      <input type="date" name="BD" id="BD"> <br>
+      <label for="typeSubscription">نوع الاشتراك</label> <br>
+      <input type="radio" value="شهري" name="typeSubscription" id="monthly"> شهري
+      <input type="radio" value="سنوي" name="typeSubscription" id="yearly">سنوي <br>
+      <label for="intersted">اهتماماتك</label> <br>
+      <input type="checkbox" name="intersted" value=" روايات " id="science">  روايات 
+      <input type="checkbox" name="intersted" value="علوم" id="science"> علوم
+      <input type="checkbox" name="intersted" value="تاريخ" id="history"> تاريخ
+      <input type="checkbox" name="intersted" value="" id="children"> كتب الأطفال <br>
+      <label for="branch">الفرع</label> <br>
+      <select name="branch" id="">
+        <option value="اختار الفرع " selected >اختار الفرع</option>
+        <option value="الحي الاول">الحي الاول</option>
+        <option value="الحي التاني">الحي التاني</option>
+        <option value="الحي التالت">الحي التالت</option>
+      </select>
+      <br>
+      <label for="">ملاحظات</label>
+      <textarea placeholder="write your idea and take u time "></textarea>
+      <br>
+      <input type="submit" value="اشترك دلوقتي"> 
+      <input type="reset" value="امسح البيانات "> <br>
+      <a href="../task.html">ارحع ل الصفحه الريسيه </a>
+    </form>
+  </section>
 </body>
 </html>
