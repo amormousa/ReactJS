@@ -1,5 +1,7 @@
 *{
-  /* background-color: lightgray; */
+  background-color: lightgray;
+  padding :0 ;
+  margin : 0 ;
 }
 /* #oneTst{
   color:rgb(255, 100, 150);
@@ -63,4 +65,8 @@ div{
   min-height :1rem;
   max-height :2rem;
   background-color: rgb(230, 232, 237);
+  margin : 4% 10% ;
+}
+p{
+  background-color:rgb(230,230,230);
 }
