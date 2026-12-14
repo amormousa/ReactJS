@@ -46,16 +46,32 @@
   margin-bottom: 10px;
   border: 1px solid rgb(230, 232, 237);
 }
-.cardBtn{
-  background-color: rgb(230, 232, 237);
-}
-.dateBtn{
-  background-color: rgb(72, 93, 145);
+
+.cardBtn h4{
+  font-family: sans-serif;
+  font-weight: 600;
+  font-size: 1.2rem;
 }
 
 .dateBtn .btn{
-background-color: rgb(24, 25, 28);
+FONT-FAMILY: SANS-SERIF;
+  FONT-WEIGHT: 600;
+  FONT-SIZE: 1.2REM;
+  border: 2px solid rgb(103, 100, 100);
+  border-radius: 5px;
+  margin: 5px;
+  padding: 5px;
+  background-color: aqua;
 }
-.sbtBtn{
-  background-color: rgb(11, 43, 127);
+.cardBtn .sbtBtn{
+  FONT-FAMILY: SANS-SERIF;
+  FONT-WEIGHT: 600;
+  FONT-SIZE: 1.2REM;
+  border: 2px solid rgb(174, 181, 249);
+  border-radius: 5px;
+  width: 80%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 10px auto;
 }
