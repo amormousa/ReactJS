@@ -60,7 +60,7 @@ div p span{
  } */
 div{
   width:50% ;
-  min-height :5rem;
-  max-height :10rem;
+  min-height :1rem;
+  max-height :2rem;
   background-color: rgb(230, 232, 237);
 }
