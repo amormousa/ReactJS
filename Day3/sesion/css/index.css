@@ -1,8 +1,8 @@
-*{
+/* *{
   background-color: lightgray;
   padding :0 ;
   margin : 0 ;
-}
+} */
 /* #oneTst{
   color:rgb(255, 100, 150);
   background-color: rgb(100, 150, 255);
@@ -59,15 +59,26 @@ div p span{
  }
  div img {
   height: 100%;
- } */
-div{
-  width:50% ;
+ /* } */
+/* div{ */
+  /* width:50% ;
   min-height :1rem;
   max-height :2rem;
   background-color: rgb(230, 232, 237);
   margin : 4% 10% ;
   padding : 10% ;
 }
-p{
-  background-color:rgb(230,230,230);
+p{ */
+  /* background-color:rgb(230,230,230); */
+/* } */
+*{
+  margin :0 ;
+  padding : 0 
+}
+a{
+  background-color: rgb(230, 232, 237);
+  color: rgb(100, 150, 255);
+  /* margin : 10px; */
+  padding : 10px;
+  font-size: 1.5rem;
 }
