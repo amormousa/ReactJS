@@ -41,3 +41,8 @@
   font-size: 1rem;
   font-weight: 400;
 }
+.info hr{
+  margin-top: 10px;
+  margin-bottom: 10px;
+  border: 1px solid rgb(230, 232, 237);
+}
