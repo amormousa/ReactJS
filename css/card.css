@@ -91,5 +91,5 @@ FONT-FAMILY: SANS-SERIF;
   align-items: center;
   justify-content: center;
   margin:10px auto; 
-  
+  /* the margin 10px for the top and bottom btn and auto for left and right */
 }
