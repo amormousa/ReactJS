@@ -85,7 +85,8 @@ FONT-FAMILY: SANS-SERIF;
   FONT-SIZE: 1.2REM;
   border: 2px solid rgb(174, 181, 249);
   border-radius: 5px;
-  width: 80%;
+  width: 80%; 
+  /* 80 % from total space of parent */
   display: flex;
   align-items: center;
   justify-content: center;
