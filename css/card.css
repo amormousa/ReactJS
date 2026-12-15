@@ -10,6 +10,7 @@
 }
 .card{
   display: flex;
+  /* without display flex cnt get all this three item the same line  */
   flex-wrap: wrap;
   justify-content: center;
   gap: 20px;
