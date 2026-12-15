@@ -90,5 +90,6 @@ FONT-FAMILY: SANS-SERIF;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin:  auto;
+  margin:10px auto; 
+  
 }
