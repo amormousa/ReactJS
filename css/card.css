@@ -63,13 +63,11 @@
 }
 
 .cardBtn h4{
-  font-family: sans-serif;
   font-weight: 600;
   font-size: 1.2rem;
 }
 
 .dateBtn .btn{
-FONT-FAMILY: SANS-SERIF; /* chooies font family for only this btn */
   FONT-WEIGHT: 600;
   FONT-SIZE: 1.2REM;
   border: 2px solid rgb(103, 100, 100);
@@ -80,7 +78,6 @@ FONT-FAMILY: SANS-SERIF; /* chooies font family for only this btn */
   background-color: aqua;
 }
 .cardBtn .sbtBtn{
-  FONT-FAMILY: SANS-SERIF;
   FONT-WEIGHT: 600;
   FONT-SIZE: 1.2REM;
   border: 2px solid rgb(174, 181, 249);
