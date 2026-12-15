@@ -25,6 +25,8 @@
 .card img{
   width: 100%; 
   /* 100% from parent  */
+  /* parent take 300 px */
+  /* img will take 300px  */
   height: 50%;
   border-radius: 10px;
 }
