@@ -1,0 +1,84 @@
+/* *{
+  background-color: lightgray;
+  padding :0 ;
+  margin : 0 ;
+} */
+/* #oneTst{
+  color:rgb(255, 100, 150);
+  background-color: rgb(100, 150, 255);
+}
+.two{
+  color: blue;
+  border : 2px  black;
+  border-style: solid;
+}
+li{
+  color: green;
+}
+div p span{
+  color: yellow;
+} */
+/* #bgimg{
+  background-image: url(../img/bg.png) ;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: top;
+  background-attachment: scroll;
+} */
+/* .first{
+  font-size: 1.5rem;
+  font-weight: 300;
+  font-style : italic ;
+  text-decoration: underline;
+  text-decoration-style:dotted ;
+  text-decoration-thickness: 3px;
+} */
+ /* .header{
+  text-align: center;
+  text-shadow: 0px 0px 5px red;
+  color: aliceblue;
+  letter-spacing: 1px;
+ }
+ .content{
+  /* text-align: justify;
+  text-align-last: center; */
+  /* line-height: 1.5;
+  letter-spacing: 1.4px;
+  word-spacing: 10px; */
+ /* }  */
+ /* section{
+  background-color : rgb(230, 232, 237);
+  line-height:25px;
+  letter-spacing: 1.4px;
+  height: 3rem;
+  overflow: hidden;
+ }
+ section div{
+  height :7rem;
+  text-align: center;
+ }
+ div img {
+  height: 100%;
+ /* } */
+/* div{ */
+  /* width:50% ;
+  min-height :1rem;
+  max-height :2rem;
+  background-color: rgb(230, 232, 237);
+  margin : 4% 10% ;
+  padding : 10% ;
+}
+p{ */
+  /* background-color:rgb(230,230,230); */
+/* } */
+*{
+  margin :0 ;
+  padding : 0 
+}
+a{
+  background-color: rgb(230, 232, 237);
+  color: rgb(100, 150, 255);
+  /* margin : 10px; */
+  padding : 10px;
+  font-size: 1.5rem;
+}
