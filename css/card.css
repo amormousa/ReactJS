@@ -11,7 +11,7 @@
 .card{
   display: flex;
   /* without display flex cnt get all this three item the same line  */
-  flex-wrap: wrap;
+  /* flex-wrap: nowrap; */
   justify-content: center;
   gap: 20px;
   margin: 4% 10%;
