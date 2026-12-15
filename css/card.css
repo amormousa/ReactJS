@@ -70,7 +70,7 @@
 }
 
 .dateBtn .btn{
-FONT-FAMILY: SANS-SERIF;
+FONT-FAMILY: SANS-SERIF; /* chooies font family for only this btn */
   FONT-WEIGHT: 600;
   FONT-SIZE: 1.2REM;
   border: 2px solid rgb(103, 100, 100);
