@@ -23,7 +23,8 @@
   border: 10px solid rgb(230, 232, 237);
 }
 .card img{
-  width: 100%;
+  width: 100%; 
+  /* 100% from parent  */
   height: 50%;
   border-radius: 10px;
 }
