@@ -9,8 +9,8 @@
   font-weight: 600;
 }
 .card{
-  /* display: flex;
-  flex-wrap: wrap; */
+  display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   gap: 20px;
   margin: 4% 10%;
