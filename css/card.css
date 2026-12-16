@@ -1,0 +1,92 @@
+*{
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+.mainTitle{
+  text-align: center;
+  margin-top: 20px;
+  font-weight: 600;
+}
+.card{
+  display: flex;
+  /* without display flex cnt get all this three item the same line  */
+  /* flex-wrap: wrap; */
+  justify-content: center;
+  gap: 20px; 
+  /* space betwen two element in our case is space bettwen our three ele */
+  margin: 4% 10%;
+  padding: 10px;
+}
+.card1{
+  width: 300px;
+  height: 450px;
+  padding: 10px;
+  border: 10px solid rgb(230, 232, 237);
+}
+.card img{
+  width: 100%; 
+  /* 100% from parent  */
+  /* parent take 300 px */
+  /* img will take 300px  */
+  height: 50%;
+  border-radius: 10px;
+}
+.cardData h4 {
+  margin-top: 18px;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+.cardData .checked {
+  margin-top: 1px;
+}
+.checked {
+  color: orange;
+}
+.info {
+  margin-top: 10px;
+}
+.info li{
+  display: inline-block;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+.info p{
+  margin-top: 10px;
+  font-size: 1rem;
+  font-weight: 400;
+}
+.info hr{
+  margin-top: 10px;
+  margin-bottom: 10px;
+  border: 1px solid rgb(230, 232, 237);
+}
+
+.cardBtn h4{
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+.dateBtn .btn{
+  FONT-WEIGHT: 600;
+  FONT-SIZE: 1.2REM;
+  border: 2px solid rgb(103, 100, 100);
+  border-radius: 5px;
+  margin: 5px;
+  padding: 5px;
+  /* padding inside space element take for make space txt(item) and border */
+  background-color: aqua;
+}
+.cardBtn .sbtBtn{
+  FONT-WEIGHT: 600;
+  FONT-SIZE: 1.2REM;
+  border: 2px solid rgb(174, 181, 249);
+  border-radius: 5px;
+  width: 80%; 
+  /* 80 % from total space of parent */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin:10px auto; 
+  /* the margin 10px for the top and bottom btn and auto for left and right */
+}
