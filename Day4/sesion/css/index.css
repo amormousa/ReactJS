@@ -29,4 +29,6 @@ div{
   /* height: 50px; */
   aspect-ratio: 1/1;
   border-radius: 50% 0 0 91%;
+  outline: 5px solid black;
+  BORDER: 5Px solid rgb(88, 59, 59);
 }
