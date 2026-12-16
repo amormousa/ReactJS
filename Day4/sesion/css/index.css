@@ -23,3 +23,7 @@ p{
   background-color: var(--a);
   font-size :var(--fsl)
 }
+div{
+  background-color: var(--a);
+  
+}
