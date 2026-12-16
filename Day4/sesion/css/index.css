@@ -12,6 +12,13 @@
   --a:green;
   --fsl:60px;
 }
+
+.edu-vic-wa-nt-beginner {
+  font-family: "Edu VIC WA NT Beginner", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
 p{
   background-color: var(--a);
   font-size :var(--fsl)
