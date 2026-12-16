@@ -44,7 +44,6 @@ input:focus{
 button:hover{
   background-color: red;
 }
-p::selection{
-  content: "Hello";
+h2:first-child{
   color: red;
 }
