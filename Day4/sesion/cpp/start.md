@@ -1,15 +1,26 @@
 # Start Commands
 
-Run these commands from the `Day4/sesion` project folder on Windows.
+Run these commands in **Command Prompt (`cmd.exe`)** from the
+`Day4\sesion` project folder. The `set` command adds MSYS2's compiler and
+runtime DLLs to `PATH` for the current terminal window.
+
+First, add MinGW to `PATH` and confirm Command Prompt can find the compiler:
+
+```bat
+set "PATH=C:\msys64\mingw64\bin;%PATH%"
+where g++
+```
+
+`where g++` should print `C:\msys64\mingw64\bin\g++.exe`. If it does not,
+check that MSYS2 is installed in `C:\msys64`.
 
 ## DualSense - Studio Edition
 
 Build and start `css/p.cpp`:
 
-```powershell
-$env:PATH = "C:\msys64\mingw64\bin;" + $env:PATH
+```bat
 g++ css\p.cpp -o p.exe -lfreeglut -lopengl32 -lglu32
-.\p.exe
+p.exe
 ```
 
 The app window is titled **DualSense - Studio Edition**.
@@ -18,10 +29,9 @@ The app window is titled **DualSense - Studio Edition**.
 
 Build and start `cpp/CG.cpp`:
 
-```powershell
-$env:PATH = "C:\msys64\mingw64\bin;" + $env:PATH
+```bat
 g++ cpp\CG.cpp -o CG.exe -lfreeglut -lopengl32 -lglu32
-.\CG.exe
+CG.exe
 ```
 
 The app window is titled **MTI DualSense - Beyond Gravity V1**.
@@ -30,10 +40,13 @@ The app window is titled **MTI DualSense - Beyond Gravity V1**.
 
 If the source has already been built, start it directly:
 
-```powershell
-.\p.exe
-.\CG.exe
+```bat
+p.exe
+CG.exe
 ```
+
+Keep the MSYS2 `bin` folder on `PATH` when launching existing executables too;
+they need `libfreeglut.dll` at runtime.
 
 ## VS Code Task
 
@@ -43,7 +56,9 @@ The VS Code task **Run p.cpp** is available from the Command Palette:
 2. Choose **Tasks: Run Task**.
 3. Select **Run p.cpp**.
 
-The task builds and runs `css/p.cpp`. Make sure `C:\msys64\mingw64\bin` is added to the system `PATH` or VS Code will not find `g++`.
+The task builds and runs `css/p.cpp`. Make sure
+`C:\msys64\mingw64\bin` is on the system `PATH` or VS Code will not find
+`g++`.
 
 ## Requirements
 
@@ -52,8 +67,9 @@ The task builds and runs `css/p.cpp`. Make sure `C:\msys64\mingw64\bin` is added
 - MinGW GCC
 - FreeGLUT
 
-Install the required compiler and library with MSYS2:
+Install the required compiler and library from the **MSYS2 MinGW 64-bit**
+terminal:
 
-```powershell
+```sh
 pacman -S --needed mingw-w64-x86_64-gcc mingw-w64-x86_64-freeglut
 ```
