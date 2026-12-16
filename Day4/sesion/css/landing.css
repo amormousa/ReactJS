@@ -2,14 +2,13 @@
   margin: 100px auto;
   background-image: url("../img/im1.webp");
   background-position: right; 
-  /* height: 500px; */
   background-repeat: no-repeat;
-  /* background-size: contain; */
   background-size: 55% auto;
   margin: 80px;
 }
 .cnt2{
-  width: 40%;
+  width: 40%; 
+  /* if comment 40% will txt display over img  */
   padding : 20px
 }
 .cnt2 p:first-child{
