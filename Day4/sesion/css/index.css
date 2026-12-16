@@ -23,13 +23,23 @@ p{
   background-color: var(--a);
   font-size :var(--fsl)
 }
-div{
+/* div{
   background-color: var(--a);
   width: 25% ;
   /* height: 50px; */
-  aspect-ratio: 1/1;
-  border-radius: 50% 0 0 91%;
-  outline: 5px solid black;
-  BORDER: 5Px solid rgb(88, 59, 59);
-  overflow: scroll;
+  /* aspect-ratio: 1/1; */
+  /* border-radius: 50% 0 0 91%; */
+  /* outline: 5px solid black; */
+  /* BORDER: 5Px solid rgb(88, 59, 59); */
+  /* overflow: scroll; */
+/* } */ 
+input{
+  width: 50%;
+  border : none;
+}
+input:focus{
+  outline: dotted 2px red;
+}
+button:hover{
+  background-color: red;
 }
