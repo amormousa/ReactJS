@@ -2,7 +2,7 @@
   margin: 100px auto;
   background-image: url("../img/im1.webp");
   background-position: right; 
-  height: 500px;
+  /* height: 500px; */
   background-repeat: no-repeat;
   /* background-size: contain; */
   background-size: 55% auto;
