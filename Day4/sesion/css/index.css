@@ -1,0 +1,12 @@
+*{
+  margin: 0px;
+  padding: 0px;
+}
+:root{
+  --a:green;
+  --fsl:60px;
+}
+p{
+  background-color: var(--a);
+  font-size :var(--fsl)
+}
