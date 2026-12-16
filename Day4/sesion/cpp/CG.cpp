@@ -2035,9 +2035,9 @@ void hud()
 
     rect(
         20,
-        H - 165,
+        H - 185,
         365,
-        145
+        165
     );
 
     color(.08f, .55f, 1);
@@ -2096,14 +2096,92 @@ void hud()
         GLUT_BITMAP_HELVETICA_12
     );
 
-    color(.25f, .85f, .65f);
+    color(
+        paused ? .98f : .25f,
+        paused ? .58f : .85f,
+        paused ? .35f : .65f
+    );
 
     text(
         35,
         H - 147,
         paused ?
-        "SYSTEM PAUSED" :
-        "ANTI-GRAVITY SYSTEM ACTIVE",
+        "PAUSED - PRESS SPACE TO PLAY" :
+        "PLAYING - PRESS SPACE TO PAUSE",
+        GLUT_BITMAP_HELVETICA_12
+    );
+
+    char activeKeys[64] = {};
+    size_t activeKeyLength = 0;
+    int activeKeyCount = 0;
+
+    for (int key = ' '; key <= '~'; key++)
+    {
+        if (!keys[key])
+            continue;
+
+        char label[8] = {};
+
+        if (key == ' ')
+        {
+            snprintf(label, sizeof(label), "SPACE");
+        }
+        else
+        {
+            label[0] = key >= 'a' && key <= 'z'
+                ? static_cast<char>(key - 'a' + 'A')
+                : static_cast<char>(key);
+        }
+
+        size_t remaining =
+            sizeof(activeKeys) - activeKeyLength;
+
+        int written = snprintf(
+            activeKeys + activeKeyLength,
+            remaining,
+            "%s%s",
+            activeKeyCount ? ", " : "",
+            label
+        );
+
+        if (written < 0 ||
+            static_cast<size_t>(written) >= remaining)
+        {
+            break;
+        }
+
+        activeKeyLength += static_cast<size_t>(written);
+        activeKeyCount++;
+
+        if (activeKeyCount == 6)
+        {
+            snprintf(
+                activeKeys + activeKeyLength,
+                sizeof(activeKeys) - activeKeyLength,
+                ", ..."
+            );
+            break;
+        }
+    }
+
+    if (activeKeyCount == 0)
+        snprintf(activeKeys, sizeof(activeKeys), "NONE");
+
+    color(.35f, .78f, 1);
+
+    text(
+        35,
+        H - 168,
+        "ACTIVE KEYS:",
+        GLUT_BITMAP_HELVETICA_12
+    );
+
+    color(1, 1, 1);
+
+    text(
+        115,
+        H - 168,
+        activeKeys,
         GLUT_BITMAP_HELVETICA_12
     );
 
@@ -2125,7 +2203,7 @@ void hud()
 
     text(
         15, 14,
-        "C Camera | N Night | F Effects | R Reverse | SPACE Pause | Z/X Zoom | ESC Exit",
+        "C Camera | N Night | F Effects | R Reverse | SPACE Play/Pause | Z/X Zoom | ESC Exit",
         GLUT_BITMAP_HELVETICA_12
     );
 
@@ -2139,17 +2217,24 @@ void hud()
 
         rect(
             W / 2.f - 100,
-            H / 2.f - 25,
+            H / 2.f - 33,
             200,
-            50
+            66
         );
 
         color(1, 1, 1);
 
         text(
             W / 2.f - 35,
-            H / 2.f - 5,
+            H / 2.f + 7,
             "PAUSED"
+        );
+
+        text(
+            W / 2.f - 67,
+            H / 2.f - 15,
+            "PRESS SPACE TO PLAY",
+            GLUT_BITMAP_HELVETICA_12
         );
     }
 

@@ -1,26 +1,27 @@
 # Start Commands
 
-Run these commands in **Command Prompt (`cmd.exe`)** from the
-`Day4\sesion` project folder. The `set` command adds MSYS2's compiler and
-runtime DLLs to `PATH` for the current terminal window.
+Run these commands in **PowerShell** from the `Day4\sesion` project folder.
+They add MSYS2's compiler and runtime DLLs to `PATH` for the current
+PowerShell window.
 
-First, add MinGW to `PATH` and confirm Command Prompt can find the compiler:
+First, add MinGW to `PATH` and confirm PowerShell can find the compiler:
 
-```bat
-set "PATH=C:\msys64\mingw64\bin;%PATH%"
-where g++
+```powershell
+$env:Path = "C:\msys64\mingw64\bin;$env:Path"
+Get-Command g++
 ```
 
-`where g++` should print `C:\msys64\mingw64\bin\g++.exe`. If it does not,
-check that MSYS2 is installed in `C:\msys64`.
+`Get-Command g++` should show
+`C:\msys64\mingw64\bin\g++.exe`. If it does not, check that MSYS2 is
+installed in `C:\msys64`.
 
 ## DualSense - Studio Edition
 
 Build and start `css/p.cpp`:
 
-```bat
+```powershell
 g++ css\p.cpp -o p.exe -lfreeglut -lopengl32 -lglu32
-p.exe
+.\p.exe
 ```
 
 The app window is titled **DualSense - Studio Edition**.
@@ -29,24 +30,37 @@ The app window is titled **DualSense - Studio Edition**.
 
 Build and start `cpp/CG.cpp`:
 
-```bat
+```powershell
 g++ cpp\CG.cpp -o CG.exe -lfreeglut -lopengl32 -lglu32
-CG.exe
+.\CG.exe
 ```
 
 The app window is titled **MTI DualSense - Beyond Gravity V1**.
+
+## CG.cpp Controls
+
+- **Space** toggles pause and play; the HUD shows the current state and
+  displays keys while they are held.
+- **W/A/S/D** move the controller; **Q/E** adjust its height.
+- **Z/X** zoom; **C** changes camera; **N** toggles night; **F** toggles
+  effects; **R** reverses rotation; **T** toggles auto-rotation; **B** resets.
+- **1-4** press the controller buttons; **Esc** exits.
 
 ## Run an Existing Executable
 
 If the source has already been built, start it directly:
 
-```bat
-p.exe
-CG.exe
+```powershell
+.\p.exe
+.\CG.exe
 ```
 
 Keep the MSYS2 `bin` folder on `PATH` when launching existing executables too;
 they need `libfreeglut.dll` at runtime.
+
+In **Command Prompt (`cmd.exe`)**, use
+`set "PATH=C:\msys64\mingw64\bin;%PATH%"` instead of the PowerShell `$env:Path`
+command above, then launch executables with `p.exe` or `CG.exe`.
 
 ## VS Code Task
 
