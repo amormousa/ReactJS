@@ -8,7 +8,6 @@
   BOX-SIZING: border-box;
 }
 
-
 :root{
   --a:green;
   --fsl:60px;
@@ -32,4 +31,5 @@ div{
   border-radius: 50% 0 0 91%;
   outline: 5px solid black;
   BORDER: 5Px solid rgb(88, 59, 59);
+  overflow: scroll;
 }
