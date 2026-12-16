@@ -35,7 +35,8 @@ p{
 /* } */ 
 input{
   width: 50%;
-  border :none;
+  border :none ;
+  border-bottom : 2px solid black;
 }
 input:focus{
   outline: dotted 2px red;
