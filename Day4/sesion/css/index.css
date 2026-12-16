@@ -44,3 +44,7 @@ input:focus{
 button:hover{
   background-color: red;
 }
+p::first-line{
+  content: "Hello";
+  color: red;
+}
