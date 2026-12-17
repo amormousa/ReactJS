@@ -35,6 +35,9 @@ g++ cpp\CG.cpp -o CG.exe -lfreeglut -lopengl32 -lglu32
 .\CG.exe
 ```
 
+Close any already-running `CG.exe` window before rebuilding, since Windows
+locks the executable while it is running.
+
 The app window is titled **MTI DualSense - Beyond Gravity V1**.
 
 ## CG.cpp Controls
