@@ -1,14 +1,13 @@
 #define _CRT_SECURE_NO_WARNINGS
 
 #include <GL/freeglut.h>
-#include <algorithm>
 #include <cmath>
 #include <cstdio>
 #include <cstdlib>
-#include <cstdint>
-#include <fstream>
-#include <utility>
-#include <vector>
+
+#ifndef GL_MULTISAMPLE
+#define GL_MULTISAMPLE 0x809D
+#endif
 
 #pragma comment(lib,"opengl32.lib")
 #pragma comment(lib,"glu32.lib")
@@ -50,16 +49,6 @@ bool autoRotate = true;
 bool energyEnabled = true;
 
 bool keys[256] = {};
-
-struct PortraitImage
-{
-    int width = 0;
-    int height = 0;
-    std::vector<unsigned char> pixels;
-};
-
-PortraitImage portraits[2];
-int activePortrait = 0;
 
 // ============================================
 // BASIC GRAPHICS FUNCTIONS
@@ -2005,180 +1994,6 @@ void rect(float x, float y,
     glEnd();
 }
 
-unsigned short bmpU16(const unsigned char* bytes)
-{
-    return static_cast<unsigned short>(
-        bytes[0] | (bytes[1] << 8)
-    );
-}
-
-unsigned int bmpU32(const unsigned char* bytes)
-{
-    return static_cast<uint32_t>(bytes[0]) |
-        (static_cast<uint32_t>(bytes[1]) << 8) |
-        (static_cast<uint32_t>(bytes[2]) << 16) |
-        (static_cast<uint32_t>(bytes[3]) << 24);
-}
-
-bool loadPortraitBmp(const char* path, PortraitImage& image)
-{
-    std::ifstream file(path, std::ios::binary);
-    unsigned char header[54] = {};
-
-    if (!file.read(
-            reinterpret_cast<char*>(header),
-            sizeof(header)) ||
-        header[0] != 'B' ||
-        header[1] != 'M' ||
-        bmpU32(header + 14) < 40 ||
-        bmpU16(header + 26) != 1 ||
-        bmpU16(header + 28) != 24 ||
-        bmpU32(header + 30) != 0)
-    {
-        std::fprintf(stderr, "Unable to load portrait BMP: %s\n", path);
-        return false;
-    }
-
-    const int width =
-        static_cast<int32_t>(bmpU32(header + 18));
-    const int signedHeight =
-        static_cast<int32_t>(bmpU32(header + 22));
-
-    if (width <= 0 ||
-        signedHeight == 0 ||
-        width > 4096 ||
-        signedHeight < -4096 ||
-        signedHeight > 4096)
-    {
-        std::fprintf(stderr, "Invalid portrait dimensions: %s\n", path);
-        return false;
-    }
-
-    const int height =
-        signedHeight < 0 ? -signedHeight : signedHeight;
-    const size_t rowStride =
-        (static_cast<size_t>(width) * 3 + 3) & ~size_t(3);
-
-    if (rowStride > 4096 * 4 ||
-        static_cast<size_t>(height) >
-            static_cast<size_t>(-1) / (static_cast<size_t>(width) * 3))
-    {
-        std::fprintf(stderr, "Portrait is too large: %s\n", path);
-        return false;
-    }
-
-    const unsigned int pixelOffset = bmpU32(header + 10);
-    if (pixelOffset < sizeof(header))
-    {
-        std::fprintf(stderr, "Invalid portrait pixel data: %s\n", path);
-        return false;
-    }
-
-    file.seekg(pixelOffset, std::ios::beg);
-    if (!file)
-    {
-        std::fprintf(stderr, "Unable to read portrait pixels: %s\n", path);
-        return false;
-    }
-
-    std::vector<unsigned char> row(rowStride);
-    std::vector<unsigned char> pixels(
-        static_cast<size_t>(width) * height * 3
-    );
-
-    for (int fileY = 0; fileY < height; fileY++)
-    {
-        if (!file.read(
-                reinterpret_cast<char*>(row.data()),
-                static_cast<std::streamsize>(row.size())))
-        {
-            std::fprintf(stderr, "Incomplete portrait image: %s\n", path);
-            return false;
-        }
-
-        const int imageY =
-            signedHeight > 0 ? fileY : height - fileY - 1;
-        unsigned char* output =
-            pixels.data() +
-            static_cast<size_t>(imageY) * width * 3;
-
-        for (int x = 0; x < width; x++)
-        {
-            output[x * 3] = row[x * 3 + 2];
-            output[x * 3 + 1] = row[x * 3 + 1];
-            output[x * 3 + 2] = row[x * 3];
-        }
-    }
-
-    image.width = width;
-    image.height = height;
-    image.pixels = std::move(pixels);
-    return true;
-}
-
-void drawActivePortrait()
-{
-    const PortraitImage& image = portraits[activePortrait];
-    if (image.pixels.empty())
-        return;
-
-    const float panelX = W - 210.f;
-    const float panelY = H - 260.f;
-    const float imageX = panelX + 12;
-    const float imageY = panelY + 36;
-    const float imageMaxWidth = 166;
-    const float imageMaxHeight = 178;
-    const float scale = std::min(
-        imageMaxWidth / image.width,
-        imageMaxHeight / image.height
-    );
-    const float drawWidth = image.width * scale;
-    const float drawHeight = image.height * scale;
-    GLint oldUnpackAlignment = 4;
-
-    glColor4f(.025f, .035f, .06f, .9f);
-    rect(panelX, panelY, 190, 240);
-
-    color(.08f, .55f, 1);
-    rect(panelX, panelY + 235, 190, 5);
-
-    color(.95f, .82f, .48f);
-    text(
-        panelX + 14,
-        panelY + 215,
-        activePortrait == 0 ? "PHOTO 1 / 2" : "PHOTO 2 / 2",
-        GLUT_BITMAP_HELVETICA_12
-    );
-
-    glColor4f(0, 0, 0, 1);
-    rect(panelX + 10, panelY + 32, 170, 180);
-
-    glGetIntegerv(GL_UNPACK_ALIGNMENT, &oldUnpackAlignment);
-    glPixelStorei(GL_UNPACK_ALIGNMENT, 1);
-    glPixelZoom(scale, scale);
-    glRasterPos2f(
-        imageX + (imageMaxWidth - drawWidth) / 2,
-        imageY + (imageMaxHeight - drawHeight) / 2
-    );
-    glDrawPixels(
-        image.width,
-        image.height,
-        GL_RGB,
-        GL_UNSIGNED_BYTE,
-        image.pixels.data()
-    );
-    glPixelZoom(1, 1);
-    glPixelStorei(GL_UNPACK_ALIGNMENT, oldUnpackAlignment);
-
-    color(1, 1, 1);
-    text(
-        panelX + 14,
-        panelY + 12,
-        "G: SWITCH PHOTO",
-        GLUT_BITMAP_HELVETICA_12
-    );
-}
-
 // ============================================
 // PROFESSIONAL HUD
 // ============================================
@@ -2224,9 +2039,9 @@ void hud()
 
     rect(
         20,
-        H - 185,
+        H - 165,
         365,
-        165
+        145
     );
 
     color(.08f, .55f, 1);
@@ -2285,96 +2100,16 @@ void hud()
         GLUT_BITMAP_HELVETICA_12
     );
 
-    color(
-        paused ? .98f : .25f,
-        paused ? .58f : .85f,
-        paused ? .35f : .65f
-    );
+    color(.25f, .85f, .65f);
 
     text(
         35,
         H - 147,
         paused ?
-        "PAUSED - PRESS SPACE TO PLAY" :
-        "PLAYING - PRESS SPACE TO PAUSE",
+        "SYSTEM PAUSED" :
+        "ANTI-GRAVITY SYSTEM ACTIVE",
         GLUT_BITMAP_HELVETICA_12
     );
-
-    char activeKeys[64] = {};
-    size_t activeKeyLength = 0;
-    int activeKeyCount = 0;
-
-    for (int key = ' '; key <= '~'; key++)
-    {
-        if (!keys[key])
-            continue;
-
-        char label[8] = {};
-
-        if (key == ' ')
-        {
-            snprintf(label, sizeof(label), "SPACE");
-        }
-        else
-        {
-            label[0] = key >= 'a' && key <= 'z'
-                ? static_cast<char>(key - 'a' + 'A')
-                : static_cast<char>(key);
-        }
-
-        size_t remaining =
-            sizeof(activeKeys) - activeKeyLength;
-
-        int written = snprintf(
-            activeKeys + activeKeyLength,
-            remaining,
-            "%s%s",
-            activeKeyCount ? ", " : "",
-            label
-        );
-
-        if (written < 0 ||
-            static_cast<size_t>(written) >= remaining)
-        {
-            break;
-        }
-
-        activeKeyLength += static_cast<size_t>(written);
-        activeKeyCount++;
-
-        if (activeKeyCount == 6)
-        {
-            snprintf(
-                activeKeys + activeKeyLength,
-                sizeof(activeKeys) - activeKeyLength,
-                ", ..."
-            );
-            break;
-        }
-    }
-
-    if (activeKeyCount == 0)
-        snprintf(activeKeys, sizeof(activeKeys), "NONE");
-
-    color(.35f, .78f, 1);
-
-    text(
-        35,
-        H - 168,
-        "ACTIVE KEYS:",
-        GLUT_BITMAP_HELVETICA_12
-    );
-
-    color(1, 1, 1);
-
-    text(
-        115,
-        H - 168,
-        activeKeys,
-        GLUT_BITMAP_HELVETICA_12
-    );
-
-    drawActivePortrait();
 
     // Bottom control panel
 
@@ -2394,7 +2129,7 @@ void hud()
 
     text(
         15, 14,
-        "C Camera | N Night | F Effects | R Reverse | G Switch Photo | SPACE Play/Pause | Z/X Zoom | ESC Exit",
+        "C Camera | N Night | F Effects | R Reverse | SPACE Pause | Z/X Zoom | ESC Exit",
         GLUT_BITMAP_HELVETICA_12
     );
 
@@ -2408,24 +2143,17 @@ void hud()
 
         rect(
             W / 2.f - 100,
-            H / 2.f - 33,
+            H / 2.f - 25,
             200,
-            66
+            50
         );
 
         color(1, 1, 1);
 
         text(
             W / 2.f - 35,
-            H / 2.f + 7,
+            H / 2.f - 5,
             "PAUSED"
-        );
-
-        text(
-            W / 2.f - 67,
-            H / 2.f - 15,
-            "PRESS SPACE TO PLAY",
-            GLUT_BITMAP_HELVETICA_12
         );
     }
 
@@ -2829,11 +2557,6 @@ void keyboardDown(unsigned char key,
     if (key == 'f')
         energyEnabled = !energyEnabled;
 
-    // Switch the HUD portrait
-
-    if (key == 'g')
-        activePortrait = (activePortrait + 1) % 2;
-
     // Toggle automatic rotation
 
     if (key == 't')
@@ -2982,7 +2705,7 @@ void init()
         GL_NICEST
     );
 
-    glEnable(0x809D);
+    glEnable(GL_MULTISAMPLE);
 
     GLfloat globalAmbient[] =
     {
@@ -3023,9 +2746,6 @@ int main(int argc, char** argv)
     );
 
     init();
-
-    loadPortraitBmp("cpp\\assets\\portrait1.bmp", portraits[0]);
-    loadPortraitBmp("cpp\\assets\\portrait2.bmp", portraits[1]);
 
     glutDisplayFunc(display);
 
