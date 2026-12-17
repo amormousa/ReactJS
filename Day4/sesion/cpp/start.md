@@ -6,7 +6,7 @@ repository root, enter that folder with:
 ```powershell
 Set-Location .\Day4\sesion
 ```
-
+### set
 Add MSYS2's compiler and runtime DLLs to `PATH` for this PowerShell window,
 then verify the compiler is available:
 
