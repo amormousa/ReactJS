@@ -4,6 +4,9 @@
 #include <cmath>
 #include <cstdio>
 #include <cstdlib>
+#include <cstdint>
+#include <fstream>
+#include <vector>
 
 #pragma comment(lib,"opengl32.lib")
 #pragma comment(lib,"glu32.lib")
@@ -45,6 +48,16 @@ bool autoRotate = true;
 bool energyEnabled = true;
 
 bool keys[256] = {};
+
+struct PortraitImage
+{
+    int width = 0;
+    int height = 0;
+    std::vector<unsigned char> pixels;
+};
+
+PortraitImage portraits[2];
+int activePortrait = 0;
 
 // ============================================
 // BASIC GRAPHICS FUNCTIONS
