@@ -1,10 +1,14 @@
-# Start Commands
+# Build and Start Commands
 
-Run these commands in **PowerShell** from the `Day4\sesion` project folder.
-They add MSYS2's compiler and runtime DLLs to `PATH` for the current
-PowerShell window.
+Run the PowerShell commands from the `Day4\sesion` project folder. To get
+there from any location:
 
-First, add MinGW to `PATH` and confirm PowerShell can find the compiler:
+```powershell
+Set-Location C:\aa\CUReactJS\Day4\sesion
+```
+
+Add MSYS2's compiler and runtime DLLs to `PATH` for this PowerShell window,
+then verify the compiler is available:
 
 ```powershell
 $env:Path = "C:\msys64\mingw64\bin;$env:Path"
@@ -15,27 +19,27 @@ Get-Command g++
 `C:\msys64\mingw64\bin\g++.exe`. If it does not, check that MSYS2 is
 installed in `C:\msys64`.
 
-## DualSense - Studio Edition
+## DualSense - Studio Edition (`cpp\p.cpp`)
 
-Build and start `css/p.cpp`:
+Build and start:
 
 ```powershell
-g++ css\p.cpp -o p.exe -lfreeglut -lopengl32 -lglu32
+g++ cpp\p.cpp -o p.exe -lfreeglut -lopengl32 -lglu32
 .\p.exe
 ```
 
 The app window is titled **DualSense - Studio Edition**.
 
-## MTI DualSense - Beyond Gravity V1
+## MTI DualSense - Beyond Gravity V1 (`cpp\CG.cpp`)
 
-Build and start `cpp/CG.cpp`:
+Build and start:
 
 ```powershell
 g++ cpp\CG.cpp -o CG.exe -lfreeglut -lopengl32 -lglu32
 .\CG.exe
 ```
 
-Close any already-running `CG.exe` window before rebuilding, since Windows
+Close an already-running `CG.exe` window before rebuilding because Windows
 locks the executable while it is running.
 
 The app window is titled **MTI DualSense - Beyond Gravity V1**.
@@ -51,21 +55,30 @@ The app window is titled **MTI DualSense - Beyond Gravity V1**.
   effects; **R** reverses rotation; **T** toggles auto-rotation; **B** resets.
 - **1-4** press the controller buttons; **Esc** exits.
 
-## Run an Existing Executable
+## Start Existing Executables
 
-If the source has already been built, start it directly:
+If the source has already been built, start either or both executables:
 
 ```powershell
 .\p.exe
 .\CG.exe
 ```
 
-Keep the MSYS2 `bin` folder on `PATH` when launching existing executables too;
-they need `libfreeglut.dll` at runtime.
+Keep the MSYS2 `bin` folder on `PATH` when launching them; they need
+`libfreeglut.dll` at runtime.
 
-In **Command Prompt (`cmd.exe`)**, use
-`set "PATH=C:\msys64\mingw64\bin;%PATH%"` instead of the PowerShell `$env:Path`
-command above, then launch executables with `p.exe` or `CG.exe`.
+## Command Prompt (`cmd.exe`)
+
+From the project folder, set `PATH` and build/run the app you want:
+
+```bat
+set "PATH=C:\msys64\mingw64\bin;%PATH%"
+g++ cpp\p.cpp -o p.exe -lfreeglut -lopengl32 -lglu32 && p.exe
+g++ cpp\CG.cpp -o CG.exe -lfreeglut -lopengl32 -lglu32 && CG.exe
+```
+
+To start executables that are already built, use `p.exe` or `CG.exe` from
+the project folder after setting `PATH`.
 
 ## VS Code Task
 
@@ -75,7 +88,7 @@ The VS Code task **Run p.cpp** is available from the Command Palette:
 2. Choose **Tasks: Run Task**.
 3. Select **Run p.cpp**.
 
-The task builds and runs `css/p.cpp`. Make sure
+The task builds and runs `cpp\p.cpp`. Make sure
 `C:\msys64\mingw64\bin` is on the system `PATH` or VS Code will not find
 `g++`.
 

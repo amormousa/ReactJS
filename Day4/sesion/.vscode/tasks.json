@@ -6,7 +6,7 @@
 			"type": "shell",
 			"command": "g++",
 			"args": [
-				"css\\p.cpp",
+				"cpp\\p.cpp",
 				"-o",
 				"p.exe",
 				"-lfreeglut",
