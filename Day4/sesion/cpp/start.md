@@ -1,10 +1,10 @@
 # Build and Start Commands
 
-Run the PowerShell commands from the `Day4\sesion` project folder. To get
-there from any location:
+Run the PowerShell commands from the `Day4\sesion` project folder. From the
+repository root, enter that folder with:
 
 ```powershell
-Set-Location C:\aa\CUReactJS\Day4\sesion
+Set-Location .\Day4\sesion
 ```
 
 Add MSYS2's compiler and runtime DLLs to `PATH` for this PowerShell window,
