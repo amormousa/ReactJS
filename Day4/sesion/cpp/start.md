@@ -44,8 +44,8 @@ The app window is titled **MTI DualSense - Beyond Gravity V1**.
 
 - **Space** toggles pause and play; the HUD shows the current state and
   displays keys while they are held.
-- **G** switches between the two bundled portrait photos in the upper-right
-  HUD panel. Keep the `cpp\assets` folder beside the project files.
+- **G** switches between the two bundled avatar portraits in the top-right
+  HUD overlay. Keep the `cpp\assets` folder beside the project files.
 - **W/A/S/D** move the controller; **Q/E** adjust its height.
 - **Z/X** zoom; **C** changes camera; **N** toggles night; **F** toggles
   effects; **R** reverses rotation; **T** toggles auto-rotation; **B** resets.
