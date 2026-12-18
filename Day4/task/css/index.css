@@ -19,4 +19,19 @@ font-size :1.4rem ;
 }
 .section{
   background-color: var(--sectionBG);
+  border-radius: 1rem;
+}
+.section .welcm{
+  font-size: 2rem;
+  padding: 1rem;
+  font-weight: 500;
+  text-align: center;
+  justify-content: center;
+}
+.pFormat{
+  color: (rgb(95, 95, 95) rgba(13, 0, 128, 0.223) blue / alpha);
+  font-size: 1rem;
+  text-align: center;
+  justify-content: center;
+  padding: 2rem;
 }
