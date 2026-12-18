@@ -71,3 +71,16 @@ font-size :1.4rem ;
 .task3 h3:nth-of-type(5){
   color: rgb(0, 211, 211);
 }
+.task4 .section{
+  padding: 2.2rem;
+}
+.task4 h2 {
+  background-color: rgb(11, 11, 27);
+  color :white ; 
+  text-align: center;
+}
+.task4 h4{
+color: antiquewhite;
+text-align: center;
+padding: .7rem;
+}
