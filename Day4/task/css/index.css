@@ -84,6 +84,12 @@ color: antiquewhite;
 text-align: center;
 padding: .7rem;
 }
+.task5 .section{
+  padding-top: 2rem;
+}
 .heads5{
-  padding-top: 1rem;
+  background-color: aqua;
+}
+.heads5 h2 , p{
+  text-align: center;
 }
