@@ -51,3 +51,23 @@ font-size :1.4rem ;
 .task2 p:last-child{
   color: rgb(225, 148, 148);
 }
+
+.task3 *{
+  padding-top: .9rem;
+  padding-bottom: .5rem;
+}
+.task3 h3:nth-of-type(1){
+  color: azure;
+}
+.task3 h3:nth-of-type(2){
+  color: rgb(114, 186, 186);
+}
+.task3 h3:nth-of-type(3){
+  color: rgb(69, 105, 105);
+}
+.task3 h3:nth-of-type(4){
+  color: rgb(56, 154, 154);
+}
+.task3 h3:nth-of-type(5){
+  color: rgb(0, 211, 211);
+}
