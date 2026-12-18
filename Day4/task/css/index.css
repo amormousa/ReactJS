@@ -4,11 +4,10 @@
   box-sizing: border-box;
 }
 :root{
-  --taskFont:rgb(156,56,78)
-}
+  --taskFont:rgb(156,56,78) ;
+  --sectionBG:rgb(115 ,88, 45) }
 body{
   padding: 1rem;
-
 }
 h1{
   color: rgb(79, 165, 241);
@@ -17,4 +16,7 @@ h1{
 section h5:first-of-type{
 color: var(--taskFont);
 font-size :1.4rem ;
+}
+.section{
+  background-color: var(--sectionBG);
 }
