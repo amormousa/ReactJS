@@ -20,6 +20,7 @@ font-size :1.4rem ;
 .section{
   background-color: var(--sectionBG);
   border-radius: 1rem;
+  padding-left: .5rem;
 }
 .section .welcm{
   font-size: 2rem;
@@ -33,5 +34,20 @@ font-size :1.4rem ;
   font-size: 1rem;
   text-align: center;
   justify-content: center;
-  padding: 2rem;
+  padding-top: 1.2rem;
+  padding-bottom: .8rem;
+}
+.task2 p{
+   padding: .6rem;
+}
+.section .heasS2{
+  color: aqua;
+  padding: 1rem;
+}
+.task2 span{
+  color : green ; 
+  font-size: 1rem;
+}
+.task2 p:last-child{
+  color: rgb(225, 148, 148);
 }
