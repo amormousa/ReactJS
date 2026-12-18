@@ -253,22 +253,3 @@ section > h5 {
   font-weight: 700;
   line-height: 14px;
 }
-
-@media (max-width: 480px) {
-  body {
-    padding-right: 18px;
-    padding-left: 18px;
-  }
-
-  h1 {
-    font-size: 21px;
-  }
-
-  .welcm {
-    font-size: 24px;
-  }
-
-  .task5 blockquote {
-    width: 100%;
-  }
-}
