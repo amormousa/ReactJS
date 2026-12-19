@@ -1,3 +1,18 @@
-h1{
-  color : red
+*{
+  padding: 0;
+  margin : 0 ;
+  box-sizing: border-box;
+}
+
+#cards{
+  margin : 3% auto ;
+  /* width: fit-content; */
+}
+#cards div {
+  display: inline-block;
+  background-color: aqua;
+  width: 30%;
+  /* aspect-ratio: 1/1; */
+  margin: 2%  auto;
+  vertical-align: middle;
 }
