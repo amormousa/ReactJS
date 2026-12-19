@@ -28,10 +28,10 @@ h3{
 
 .image {
   width: 40%;
-  height: 290px;
+  height: 140px;
   background-image: url("../img/flipped_image.png");
   background-position: center;
-  background-size: cover;
+  background-size: contain;
   background-repeat: no-repeat;
 }
 .formIn input{
