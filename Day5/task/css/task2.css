@@ -31,3 +31,22 @@
   line-height: 1.5;
   width: 620px;
 }
+.title .titleP{
+  font-size: 1.6rem;
+  font-weight: 300;
+  opacity: .6;
+  letter-spacing: .3px;
+}
+.threeC div {
+  display: inline-block;
+  vertical-align: middle;
+  width: 80px;
+  height: 90px ;
+  background-color: #FAA935;
+  margin: 40px;
+  border-radius: 20px 0;
+  font-size: 1.8;
+}
+/* .threeC div {
+
+} */
