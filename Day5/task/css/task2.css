@@ -7,5 +7,7 @@
   display: inline-block;
 }
 .sec div {
-  background-color: aqua;
+  background-color: aqua; 
+  height: 200px;
+  width: 49%;
 }
