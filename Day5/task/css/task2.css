@@ -37,6 +37,7 @@
   opacity: .6;
   letter-spacing: .3px;
 }
+
 .threeC div {
   display: inline-block;
   vertical-align: middle;
@@ -45,8 +46,10 @@
   background-color: #FAA935;
   margin: 40px;
   border-radius: 20px 0;
-  font-size: 1.8;
+  font-size: 1.8rem;
+  text-align: center;
+  font-weight: 500;
+  justify-content: center;
+    line-height: 90px;
+    color: white;
 }
-/* .threeC div {
-
-} */
