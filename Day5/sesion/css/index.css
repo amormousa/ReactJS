@@ -5,7 +5,9 @@
 }
 
 #cards{
-  /* margin : 3% auto ; */
+  margin : 3% auto ;
+  /* display: flex;  flex-direction: column-reverse; */
+
   /* text-align: center; */
   /* width: fit-content; */
 }
