@@ -27,7 +27,8 @@ section + section {
   margin-top: 24px;
 }
 
-section > h5 {
+section > h5 { 
+  /* task 1 task2 task3 task4 task5 */
   margin-bottom: 10px;
   color: #d97738;
   font-size: 14px;
@@ -96,7 +97,7 @@ section > h5 {
 .task2 span {
   color: #147c25;
   font-size: 16px;
-  font-weight: 700;
+  font-weight: 900;
 }
 
 .task2 p:last-child {
@@ -143,7 +144,7 @@ section > h5 {
 
 .task4 .section {
   padding: 36px 15px 31px;
-}
+} 
 
 .task4 h2 {
   background: #203957;
@@ -159,7 +160,7 @@ section > h5 {
   color: #d98756;
   font-size: 12px;
   font-weight: 400;
-  letter-spacing: 4px;
+  letter-spacing: 9px;
   line-height: 15px;
   text-align: center;
 }
@@ -196,6 +197,7 @@ section > h5 {
   letter-spacing: -1.5px;
   line-height: 43px;
   text-align: center;
+  text-shadow:0px 2px white;
 }
 
 .heads5 p {
