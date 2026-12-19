@@ -3,11 +3,31 @@
   padding: 0;
   box-sizing: border-box;
 }
-.sec{
+/* .sec{
+  background-color: brown;
+} */
+.sec .img , .sec .content  {
   display: inline-block;
-}
-.sec div {
-  background-color: aqua; 
+  /* background-color: rgb(53, 70, 70);  */
   height: 200px;
   width: 49%;
+  vertical-align: middle;
+}
+.sec .img , .title{
+  padding: 10%;
+}
+.title .topBtn{
+  color : #0B2727;
+  background-color: #FAA935;
+  border-radius: 20px;
+  width: 6.5rem;
+  height: 1.9rem;
+  border: none;
+}
+.content .title h2{
+  font-size: 3.6rem;
+  font-weight: 500;
+  font-stretch: condensed;
+  line-height: 1.5;
+  width: 620px;
 }
