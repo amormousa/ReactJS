@@ -77,8 +77,15 @@
 .last div {
   display: inline-block;
   width : 27%;
-  height :90%;
+  height :65%;
   vertical-align: bottom;
+  border-right:2px solid #FAA935;
+
+  /* margin: 30px 50px 0 20px; */
+  /* padding: 20px; */
+}
+.last div:last-child div {
+  border-right: none;
 }
 .last div i , .last div h3 {
   display: inline-block;
