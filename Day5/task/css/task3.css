@@ -9,7 +9,27 @@
 .sec .title , .sec .imgs {
   display: inline-block;
   vertical-align: middle;
-  height: 200px;
+  height: 500px;
   width: 49%;
   background-color: aqua;
+}
+.sec .imgs div {
+  display: inline-block;
+  vertical-align: middle;
+  width: 31% ;
+  height: 450px;
+  padding-top:5% ;
+  padding-left:3% ;
+}
+.sec .imgs div:nth-of-type(2) {
+    margin-top:7.5% ;
+}
+.sec .imgs div:nth-of-type(3){
+    margin-top:19% ;
+}
+.sec .imgs div img , .sec .imgs div video {
+  border: 2px solid #FAA935;
+  border-radius: 10px;
+  width: 100% ;  height: 100%;
+  object-fit: cover;
 }
