@@ -80,12 +80,9 @@
   height :65%;
   vertical-align: bottom;
   border-right:2px solid #FAA935;
-
-  /* margin: 30px 50px 0 20px; */
-  /* padding: 20px; */
 }
-.last div:last-child div {
-  border-right: none;
+.last > div:last-of-type {
+    border-right: none;
 }
 .last div i , .last div h3 {
   display: inline-block;
@@ -108,7 +105,7 @@
   width: 10%;
   height: 70%;
   border-radius: 15px 0px ;
-  margin: 5px auto;
+  margin: 10px auto;
 }
 .last button  .fa-search {
   font-size: 30px;
