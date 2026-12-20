@@ -9,7 +9,6 @@
 .sec .title , .sec .imgs {
   display: inline-block;
   vertical-align: middle;
-  height: 500px;
   width: 49%;
 }
 .sec .imgs div {
