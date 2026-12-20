@@ -14,7 +14,8 @@
   vertical-align: middle;
 }
 .sec .img , .title{
-  padding: 10%;
+  margin: 0 auto;
+  padding: 10% 7%;
 }
 .title .topBtn{
   color : #0B2727;
