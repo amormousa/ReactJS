@@ -76,3 +76,22 @@
   border: none;
   border-radius: 80px;
 }
+.last div {
+  display: inline-block;
+  width : 27%;
+  height :90%;
+  background-color: aqua;
+  vertical-align: bottom;
+}
+.last button {
+  background-color: #FAA935;
+  color: white;
+  border: none;
+  width: 10%;
+  height: 70%;
+  border-radius: 15px 0px ;
+  margin: 5px auto;
+}
+.last button  .fa-search {
+  font-size: 30px;
+}
