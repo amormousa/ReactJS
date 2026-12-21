@@ -3,19 +3,21 @@
   padding: 0;
   box-sizing: border-box;
 }
+
+.d-inlin-block{
+  display: inline-block;
+  vertical-align: top;
+}
 section {
   height: 800px;
-  width: 100%;
-  display: inline-block;
-  vertical-align: middle;
 }
 
 section .left {
   width: 10%;
   height: 900px;
   background-color: rgb(236, 233, 233);
-  vertical-align: top;
-  display: inline-block;
+  /* vertical-align: top;
+  display: inline-block; */
   color:#2F2F2F
 }
 .left div  {
