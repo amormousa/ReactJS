@@ -55,12 +55,10 @@
 }
 .sec3 {
   height: 300px;
-  background-color: aqua;
-  margin: 10%;
+  margin: 0px 10%;
 }
 .sec3 .part1 , .sec3 .part2 {
   height: 250px ;
-  background-color: blue;
   display: inline-block; 
   vertical-align: middle;
 }
@@ -87,10 +85,26 @@
   width: 30%;
   height: 200px;
   display: inline-block;
-  vertical-align: middle;
+  vertical-align: bottom;
   margin: 10px;
-  background-color: #444;
   border-radius: 5px;
   border-right: 2px solid #FF7E01;
   border-bottom: 2px solid #FF7E01;
+}
+.sec3 .part2 .three button {
+  color: white;
+  background-color: #FF7E01;
+  border: none;
+  border-radius: 50%;
+  width: 70px;
+  height: 65px;
+}
+.sec3 .part2 .three h3{
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+.sec3 .part2 .three p{
+  font-size: 1.2rem;
+  font-weight: 300;
+  opacity: .7;
 }
