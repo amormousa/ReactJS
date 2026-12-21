@@ -35,3 +35,11 @@ section .body {
   letter-spacing: .6px;
   color: black;
 }
+.body .three {
+  display: inline-block;
+  vertical-align: top;
+  background-color: blue;
+  height: 150px;
+  width: 31.6%;
+  margin-left: 1%;
+}
