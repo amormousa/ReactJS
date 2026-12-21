@@ -3,7 +3,13 @@
   padding: 0;
   box-sizing: border-box;
 }
+:root{
+  --bg:rgb(236, 233, 233);
+  --white:#FFFFFF;
+  --or: #FF8A00;
+  --black:rgb(0, 0, 0);
 
+}
 .d-inlin-block{
   display: inline-block;
   vertical-align: top;
@@ -15,22 +21,18 @@ section {
 section .left {
   width: 10%;
   height: 900px;
-  background-color: rgb(236, 233, 233);
-  /* vertical-align: top;
-  display: inline-block; */
-  color:#2F2F2F
+  background-color:var(--bg);
 }
 .left div  {
   margin: 60px 3rem;
-  align-items: center;
 }
 .left div i {
-  color :#B4BCCF;
+  color :var(--white);
   font-size: 48px;
 }
 .left div:hover i{
-  color:#FFFFFF ;
-  background-color:#FF8A00 ;
+  color:var(--bg) ;
+  background-color: var(--or);
    border-radius: 20px;
   padding: 10px;
 }
@@ -48,7 +50,7 @@ section .main {
 section .right {
   width: 15%;
   height: 600px;
-  background-color: black;
+  background-color:var(--black) ;
   vertical-align: middle;
   display: inline-block;
 }
