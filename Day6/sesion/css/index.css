@@ -8,7 +8,6 @@
   --white:#FFFFFF;
   --or: #FF8A00;
   --black:rgb(0, 0, 0);
-
 }
 .d-inlin-block{
   display: inline-block;
@@ -17,7 +16,6 @@
 section {
   height: 800px;
 }
-
 section .left {
   width: 10%;
   height: 900px;
@@ -36,28 +34,22 @@ section .left {
    border-radius: 20px;
   padding: 10px;
 }
-
 section .main {
   width: 65%;
   height: 600px;
   padding: 3%;
 }
-/* .main .top {
-  width: 100%;
-} */
 .main .top .head , .main .top .search {
   display: inline-block;
   vertical-align: bottom; 
-  margin: 40px 0rem;
+  margin: 40px 2.5rem;
 }
 .main .top .head{
     width: 29%;
-
 }
 .main .top .head p {
   opacity: .7;
   font-family: 1.3;}
-
 .main .top .head h3 {
   font-size: 1.7rem;
   letter-spacing: .3px;
@@ -86,10 +78,10 @@ input:focus{
 }
 .body{
   width: 100%;
-  height: 350px;
+  height: 400px;
   background-color: #2F2F2F;
   border-radius: 20px;
-
+  padding : 4%;
 }
 .body .txt , .body .img {
   display: inline-block;
