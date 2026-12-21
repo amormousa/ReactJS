@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+section {
+  height: 800px;
+  width: 100%;
+  background-color: aqua;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+section .left {
+  width: 10%;
+  height: 600px;
+  background-color: black;
+  vertical-align: middle;
+  display: inline-block;
+
+
+}
+
+section .main {
+  width: 65%;
+  height: 600px;
+  vertical-align: middle;
+  display: inline-block;
+
+
+}
+
+section .right {
+  width: 15%;
+  height: 600px;
+  background-color: black;
+  vertical-align: middle;
+  display: inline-block;
+}
+.left div  {
+  margin: 40px 3rem;
+  align-items: center;
+}
+.left div i {
+  color :#B4BCCF;
+  font-size: 28px;
+}
+.left div:first-child i{
+  color:#FFFFFF ;
+  background-color:#FF8A00 ;
+}
+.main .head {
+  background-color: aqua;
+}
