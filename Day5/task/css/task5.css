@@ -5,7 +5,6 @@
 }
 section {
   height: 500px;
-  background-color: aqua; 
   margin: 15% 10% ;
 
 }
@@ -13,7 +12,6 @@ section .head{
   margin-bottom: 10px;
 }
 section .body {
-  background-color: black;
   height: 250px;
 }
 .head button {
@@ -38,10 +36,9 @@ section .body {
 .body .three {
   display: inline-block;
   vertical-align: middle;
-  background-color: blue;
   height: 150px;
   width: 31.6%;
-  margin-left: 1%;
+  margin-top: 3%;
 }
 .body .three p {
   opacity: .6;
