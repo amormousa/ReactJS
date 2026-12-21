@@ -40,34 +40,18 @@ section .left {
 section .main {
   width: 65%;
   height: 600px;
-  /* background-color: black; */
-  vertical-align: middle;
-  display: inline-block;
-  /* margin-top: 30px; */
-
+  padding: 3%;
 }
-
-section .right {
-  width: 15%;
-  height: 600px;
-  background-color:var(--black) ;
-  vertical-align: middle;
-  display: inline-block;
-}
-
-.main .top {
-  /* background-color: red ; */
-    /* display: inline-block;
-  vertical-align: top; */
+/* .main .top {
   width: 100%;
-}
+} */
 .main .top .head , .main .top .search {
   display: inline-block;
-  vertical-align: bottom;  margin: 40px 3rem;
-
+  vertical-align: bottom; 
+  margin: 40px 0rem;
 }
 .main .top .head{
-    width: 49%;
+    width: 29%;
 
 }
 .main .top .head p {
@@ -81,7 +65,7 @@ section .right {
 .main .top .search {
   background-color: #B4BCCF69;
   border-radius: 20px;
-  width: 220px;
+  width:50%;
   display: inline-block;
   border-radius: 40px;
   overflow: hidden;
@@ -281,3 +265,11 @@ input:focus{
     font-size: 48px;
   }
 }
+section .right {
+  width: 15%;
+  height: 600px;
+  background-color:var(--black) ;
+  vertical-align: middle;
+  display: inline-block;
+}
+
