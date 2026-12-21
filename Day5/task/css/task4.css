@@ -1,0 +1,28 @@
+.aboutus {
+  background-color: aqua;
+  height: 500px;
+  width: 100%;
+  background-image: url("../img/img5.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-repeat: no-repeat;
+  /* display: flex;
+  justify-content: center;
+  align-items: center;*/
+  position: relative;
+  margin-top: 10%;
+} 
+div h2 {
+  text-align: center;
+  position: absolute;
+  /* justify-content: center;  */
+  top: 35%;
+  left: 40%; 
+  color: white;
+  font-size: 4rem;
+}
+.aboutus span{
+  color: #FF7E01;
+  font-size: 4.2rem;
+}
