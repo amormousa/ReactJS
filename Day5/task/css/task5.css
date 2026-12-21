@@ -37,9 +37,37 @@ section .body {
 }
 .body .three {
   display: inline-block;
-  vertical-align: top;
+  vertical-align: middle;
   background-color: blue;
   height: 150px;
   width: 31.6%;
   margin-left: 1%;
+}
+.body .three p {
+  opacity: .6;
+  line-height: 1.2;
+}
+.body .three .imgs , .body .three .title {
+  display: inline-block;
+  vertical-align: top;
+}
+.body .three .imgs {
+  width : 40% ; 
+  height: 100px;
+  object-fit: contain;
+  margin-top: 5%;
+}
+.body .three .imgs img {
+  width: 100%;
+  height: 100%;
+}
+.body .three .title {
+  padding: 5%;
+}
+.body .three .title h3{
+  font-size: 1.9rem;
+}
+.body .three .title p {
+  font-size: 1.6 ; 
+  opacity: .7;
 }
