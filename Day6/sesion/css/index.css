@@ -245,5 +245,44 @@ input:focus{
 section .right {
   width: 24%;
   height: 600px;
-  background-color:var(--black) ;
+  background-color: var(--black);
+  padding-top: 3%;
+}
+.profile {
+  width: 99%;
+  height: 150px;
+  background-color: #d51d1d;
+}
+
+.profile .name {
+  width: 70%;
+  height: 130px;
+  display: inline-block;
+  background-color: #9f7a399b;
+}
+
+.profile .img {
+  width: 28%;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.profile .img img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile .name h3 {
+  display: inline-block;
+
+}
+
+.profile .notf {
+  width: 25%;
+  height: 130px;
+  display: inline-block;
+  vertical-align: middle;
+  background-color: #9f7a399b;
 }
