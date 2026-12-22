@@ -243,9 +243,9 @@ input:focus{
   cursor: pointer;
 }
 section .right {
-  width: 15%;
+  width: 24%;
   height: 600px;
   background-color:var(--black) ;
-  vertical-align: middle;
-  display: inline-block;
+  /* vertical-align: middle;
+  display: inline-block; */
 }
