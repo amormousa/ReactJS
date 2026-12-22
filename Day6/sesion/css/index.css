@@ -278,11 +278,13 @@ section .right {
   display: inline-block;
 
 }
-
 .profile .notf {
   width: 25%;
   height: 130px;
   display: inline-block;
   vertical-align: middle;
   background-color: #9f7a399b;
+}
+.notf{
+  font-size: 30px;
 }
