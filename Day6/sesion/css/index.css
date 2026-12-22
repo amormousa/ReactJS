@@ -246,6 +246,4 @@ section .right {
   width: 24%;
   height: 600px;
   background-color:var(--black) ;
-  /* vertical-align: middle;
-  display: inline-block; */
 }
