@@ -287,4 +287,6 @@ section .right {
 }
 .notf{
   font-size: 30px;
+   position: relative;
+  top: 30px;
 }
