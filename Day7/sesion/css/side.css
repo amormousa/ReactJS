@@ -1,0 +1,23 @@
+* {margin: 0;  padding: 0;  box-sizing: border-box;}
+a {  text-decoration: none;}
+ul{  list-style: none;}
+.container {  margin-right: auto; margin-left: auto; width: 85%;}
+.container-full { width: 100%;  overflow: hidden;}
+.d-flex {  display: flex;  flex-wrap: wrap;}
+.py-5{padding-bottom: 2.5%; padding-top : 2.5%}
+.between-justify{justify-content: space-between}
+.align-item-center{align-items: center;}
+.w-10{width: 10%;}
+.w-30{width: 30%;}
+.w-40{width: 40%;}
+.w-50{width: 50%;}
+.vh{height: 100vh;}
+.text-dark{color:black}
+.bg-1{background-color: aqua;}
+.bg-2{background-color: rgb(40, 98, 98);}
+.bg-3{background-color: rgb(198, 76, 51);}
+.flex-col{
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+}
