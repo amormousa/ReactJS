@@ -378,12 +378,12 @@ section .right {
   position: relative;
   left: 10px;
   margin-right: 90px;
-    top: 20px;
+  top: 20px;
 
 }
-.auther p {
-    position: relative;
-  left: 10px;
-      top: 25px;
 
+.auther p {
+  position: relative;
+  left: 10px;
+  top: 25px;
 }
