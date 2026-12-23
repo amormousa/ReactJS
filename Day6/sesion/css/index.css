@@ -375,9 +375,8 @@ section .right {
   font-size: 1.3rem;
   position: relative;
   left: 10px;
-  margin-right: 90px;
+  margin-right: 130px;
   top: 20px;
-
 }
 
 .auther p {
@@ -390,20 +389,20 @@ section .right {
   width: 90%;
   height: 200px;
   background-color: #00C853;
-    margin-top: 40px;
-
+  margin-top: 40px;
 }
 
 .ordermore {
   height: 20px;
   width: 49%;
-  /* background-color: #050505; */
 }
-
+a{text-decoration: none;  color: #FF8A00;
+}
 .seemore {
   height: 20px;
   width: 49%;
   position: relative;
-  left: 5px;
-  /* background-color: #011c0c; */
+  left: 80px;
+  color: #FF8A00;
+  font-size: 1.4rem;
 }
