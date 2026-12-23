@@ -16,6 +16,7 @@ ul{  list-style: none;}
 .bg-1{background-color: aqua;}
 .bg-2{background-color: rgb(40, 98, 98);}
 .bg-3{background-color: rgb(198, 76, 51);}
+.text-dark{color: black;}
 .flex-col{
   flex-direction: column;
   justify-content: space-evenly;
@@ -26,7 +27,4 @@ li:hover{
   padding: 5%;
   border-radius: 20px;
   border:none
-}
-.text-dark{
-  color: black;
 }
