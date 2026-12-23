@@ -30,4 +30,13 @@ ul{  list-style: none;}
 }
 .item{
   height: 250px;
+  align-items: center;
+}
+.item img {
+  height: 80% ;width: 80%;  align-items: center;
+
+}
+.item h2 {
+  align-items: center;
+
 }
