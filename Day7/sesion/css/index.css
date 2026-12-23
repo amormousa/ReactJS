@@ -1,0 +1,44 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  margin-right: auto;
+  background-color: aqua;
+}
+
+.container-full {
+  width: 100%;
+  overflow: hidden;
+}
+
+.d-flex {
+  display: flex;
+}
+
+.card {
+  width: 30%;
+  height: 10rem;
+  margin-top: 4%;
+}
+
+.card:nth-child(1) {
+  background-color: aliceblue;
+  height: 6rem;
+}
+
+.card:nth-child(2) {
+  background-color: rgb(58, 109, 153);
+
+}
+
+.card:nth-child(3) {
+  background-color: rgb(51, 56, 59);
+
+}

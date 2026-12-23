@@ -385,3 +385,25 @@ section .right {
   left: 10px;
   top: 25px;
 }
+
+.pro {
+  width: 90%;
+  height: 200px;
+  background-color: #00C853;
+    margin-top: 40px;
+
+}
+
+.ordermore {
+  height: 20px;
+  width: 49%;
+  /* background-color: #050505; */
+}
+
+.seemore {
+  height: 20px;
+  width: 49%;
+  position: relative;
+  left: 5px;
+  /* background-color: #011c0c; */
+}
