@@ -21,3 +21,12 @@ ul{  list-style: none;}
   justify-content: space-evenly;
   align-items: center;
 }
+li:hover{
+  background-color:aqua ;
+  padding: 5%;
+  border-radius: 20px;
+  border:none
+}
+.text-dark{
+  color: black;
+}
