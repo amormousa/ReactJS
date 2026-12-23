@@ -6,6 +6,7 @@ ul{  list-style: none;}
 .d-flex {  display: flex;  flex-wrap: wrap;}
 .py-5{padding-bottom: 2.5%; padding-top : 2.5%}
 .between-justify{justify-content: space-between}
+.justify-center{  justify-content: center;}
 .align-item-center{align-items: center;}
 .w-10{width: 10%;}
 .w-30{width: 30%;}
