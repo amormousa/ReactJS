@@ -1,14 +1,19 @@
 * {margin: 0;  padding: 0;  box-sizing: border-box;}
 a {  text-decoration: none;}
 ul{  list-style: none;}
+input:focus{outline: none}
 .container {  margin-right: auto; margin-left: auto; width: 85%;}
 .container-full { width: 100%;  overflow: hidden;}
 .d-flex {  display: flex;  flex-wrap: wrap;}
 .py-5{padding-bottom: 2.5%; padding-top : 2.5%}
+.py-10{padding-bottom: 5%; padding-top : 5%}
 .between-justify{justify-content: space-between}
+.around-justify{justify-content: space-around}
+.evenly-justify{justify-content: space-evenly}
 .justify-center{  justify-content: center;}
 .align-item-center{align-items: center;}
 .w-10{width: 10%;}
+.w-20{width: 20%;}
 .w-30{width: 30%;}
 .w-40{width: 40%;}
 .w-50{width: 50%;}
@@ -25,7 +30,7 @@ ul{  list-style: none;}
 .d-flex-column {
   display: flex;
   flex-direction: column;
-  align-items: center;
+  /* align-items: center; */
 }
 .header p  {
   width:60%;
@@ -33,4 +38,7 @@ ul{  list-style: none;}
 }
 .register{
   height: 500px;
+}
+.fn, .ln{
+  font-size: 1.6rem;
 }
