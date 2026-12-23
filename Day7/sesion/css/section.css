@@ -6,7 +6,9 @@ ul{  list-style: none;}
 .d-flex {  display: flex;  flex-wrap: wrap;}
 .py-5{padding-bottom: 2.5%; padding-top : 2.5%}
 .between-justify{justify-content: space-between}
+.justify-center {  justify-content: center;}
 .align-item-center{align-items: center;}
+.mt-10{margin-top: 10%;}
 .w-10{width: 10%;}
 .w-30{width: 30%;}
 .w-40{width: 40%;}
@@ -19,7 +21,7 @@ ul{  list-style: none;}
 .text-dark{color: black;}
 .title{
   text-align: center;
-}
+box-shadow: 0 2px 2px -1px red;}
 .title h3{
   font-size: 1.5rem;
 }
@@ -33,10 +35,8 @@ ul{  list-style: none;}
   align-items: center;
 }
 .item img {
-  height: 80% ;width: 80%;  align-items: center;
-
+  height: 80% ;width: 100%;  align-items: center;
 }
-.item h2 {
-  align-items: center;
-
+hr{
+  opacity: .7;
 }
