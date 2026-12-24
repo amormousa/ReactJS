@@ -20,6 +20,7 @@ input:focus {  outline: none;}
 .align-item-center {  align-items: center;}
 .align-start {  align-items: flex-start;}
 .align-end {  align-items: flex-end;}
+.align-center{text-align:center}
 .gap-10 {  gap: 10px;}
 .gap-20 {  gap: 20px;}
 .gap-30 {  gap: 30px;}
@@ -144,4 +145,15 @@ input:focus {  outline: none;}
   background-size: cover;
   width: 64.5%;
   aspect-ratio: 1/.896;
+}
+.iconcall{
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  
+}
+.iconcall ul li  {
+  position: relative;
+  top:-5px;
+  left:-2.5px;
 }
