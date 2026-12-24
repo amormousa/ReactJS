@@ -104,6 +104,15 @@ input:focus {  outline: none;}
   top: -10px;
   left: 5px;
   font-size: 1.6rem;
-    margin: 15px auto;
-
+  margin: 15px auto;
+}
+.contact h2{
+  font-size: 1.9rem;  margin-bottom: 10px;
+}
+.contact p {
+  opacity: .7;
+}
+.contact p span{
+  font-size: 1.4rem;
+  opacity: 1;
 }
