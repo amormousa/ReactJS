@@ -28,6 +28,7 @@ input:focus {  outline: none;}
 .w-20 { width: 20%; }
 .w-25 { width: 25%; }
 .w-30 { width: 30%; }
+.w-35 { width: 35%; }
 .w-40 { width: 40%; }
 .w-50 { width: 50%; }
 .w-60 { width: 60%; }
@@ -136,4 +137,11 @@ input:focus {  outline: none;}
 .onbordingform div:last-child{
   padding: none;
   background-color: #F5A000;
+}
+.imgform {
+  background-image: url(../img/pexels-wearelivingart-7942896.jpg);
+  background-position: center;
+  background-size: cover;
+  width: 64.5%;
+  aspect-ratio: 1/.896;
 }
