@@ -116,3 +116,24 @@ input:focus {  outline: none;}
   font-size: 1.4rem;
   opacity: 1;
 }
+.inptform{
+  font-size: 1.6rem;
+  color :var(--bg-white);
+  background-color: transparent;
+  max-width: 85%;
+
+}
+.inputform{
+  background-color: var(--text-muted);
+  max-width: 90%;
+  margin: 20px auto;
+}
+.subbtn{
+  margin: 10px auto;
+  color :var(--bg-white);
+  align-items: center;
+}
+.onbordingform div:last-child{
+  padding: none;
+  background-color: #F5A000;
+}
