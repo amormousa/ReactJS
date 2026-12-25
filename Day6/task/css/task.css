@@ -146,14 +146,14 @@ input:focus {  outline: none;}
   width: 64.5%;
   aspect-ratio: 1/.896;
 }
-.iconcall{
+.iconcalll{
   height: 50px;
   width: 50px;
   border-radius: 50%;
   
 }
-.iconcall ul li  {
+/* .iconcalll ul li  {
   position: relative;
   top:-5px;
   left:-2.5px;
-}
+} */
