@@ -126,7 +126,6 @@ input:focus {  outline: none;}
   color :var(--bg-white);
   background-color: transparent;
   max-width: 85%;
-
 }
 .inputform{
   background-color: var(--text-muted);
