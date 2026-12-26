@@ -114,8 +114,8 @@ td {
     justify-content: center;
 }
 .my-5{margin-top: 2.5%; margin-bottom: 2.5%;}
-.mt-10{margin-top: 19%;}
-.mb-10{margin-bottom: 10%;}
+.mt-10{margin-top: 20px;}
+.mb-10{margin-bottom: 60px;}
 .m-auto {
     margin-left: auto;
     margin-right: auto;
@@ -145,10 +145,16 @@ td {
 .fs-lg{
     font-size: 4rem;
 }
+.fs-l{
+    font-size: 1.5rem;
+}
 .secscreen{
   box-shadow: 0 0 5px var(--dark);
   border-radius: 10px;
 }
-.secimg{
+.secimg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
     border-radius: 30px;
 }
