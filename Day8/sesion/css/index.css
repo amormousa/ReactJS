@@ -113,7 +113,7 @@ td {
 .justify-center {
     justify-content: center;
 }
-
+.my-5{margin-top: 2.5%; margin-bottom: 2.5%;}
 .m-auto {
     margin-left: auto;
     margin-right: auto;
@@ -135,4 +135,10 @@ td {
 .py-2{
     padding-top: 2%;
     padding-bottom: 2%;
+}
+.fs-lg{
+    font-size: 4rem;
+}
+.secscreen{
+  box-shadow: 0 0 2px var(--dark);
 }
