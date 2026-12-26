@@ -160,3 +160,8 @@ td {
     object-fit: cover;
     border-radius: 30px;
 }
+.stic{
+    position: sticky;
+    top:0;
+    background-color: #92b12594;
+}
