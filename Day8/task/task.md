@@ -353,8 +353,7 @@ Rotate the resulting point by 90° around point B.
 1.  **M1:** Shift B to the origin.
 2.  **M2:** Rotate around the origin.
 3.  **M3:** Shift back.
-
-### Rotation matrix (90° counterclockwise)
+)
 
 \[
 ```{=tex}
