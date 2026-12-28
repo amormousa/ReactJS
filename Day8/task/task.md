@@ -343,8 +343,7 @@ Rotate the resulting point by 90° around point B.
   Second operation        Reflection around X-axis   Rotation 90° around B
   Original point          (4, 5)                     (4, 5)
   Rotation center         (1, 2)                     (1, 2)
-  After first operation   (-2, 5)                    (4, -5)
-  Final result            **(-2, -5)**               **(8, 5)**
+
 
 ## Important Exam Notes
 
