@@ -356,6 +356,16 @@ Rotate the resulting point by 90° around point B.
 
 ### Rotation matrix (90° counterclockwise)
 
+\[
+```{=tex}
+\begin{bmatrix}
+0&-1&0\\
+1&0&0\\
+0&0&1
+\end{bmatrix}
+```
+\]
+
 ### Reflection matrix around the X-axis
 
 \[
