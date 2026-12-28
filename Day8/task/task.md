@@ -346,10 +346,10 @@ Rotate the resulting point by 90° around point B.
   After first operation   (-2, 5)                    (4, -5)
   Final result            **(-2, -5)**               **(8, 5)**
 
-## Important Exam Notes
-
-### Rotation around a point B (not the origin)
-
+1.  **M1:** Shift B to the origin.
+2.  **M2:** Rotate around the origin.
+3.  **M3:** Shift back.
+)
 
 \[
 ```{=tex}
