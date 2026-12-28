@@ -383,8 +383,7 @@ Rotate the resulting point by 90° around point B.
 The last transformation is placed on the left, while the first
 transformation is placed on the right:
 
-\[ M\_{`\text{final}`{=tex}}=
-M\_{`\text{last}`{=tex}}`\times`{=tex}`\cdots`{=tex}`\times `{=tex}M\_{`\text{first}`{=tex}}
-\]
 
 
+**Remember:** Changing the order of transformations changes the final
+result because matrix multiplication is not commutative.
