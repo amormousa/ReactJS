@@ -366,6 +366,7 @@ Rotate the resulting point by 90° around point B.
 ```
 \]
 
+### Reflection matrix around the X-axis
 
 \[
 ```{=tex}
