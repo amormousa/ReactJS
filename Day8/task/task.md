@@ -387,5 +387,4 @@ transformation is placed on the right:
 M\_{`\text{last}`{=tex}}`\times`{=tex}`\cdots`{=tex}`\times `{=tex}M\_{`\text{first}`{=tex}}
 \]
 
-**Remember:** Changing the order of transformations changes the final
-result because matrix multiplication is not commutative.
+
